@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==============================
+   🎨 ESTILOS PERSONALIZADOS GLOBALMENTE
+   ============================== */
+
+/* 🔸 Personalización de selects */
+select {
+  background-color: #FBF8F5;
+  border-color: #A0522D;
+  color: #4B3C2E;
+}
+
+select option {
+  background-color: #FBF8F5;
+  color: #4B3C2E;
+}
+
+select option:hover {
+  background-color: #E3D9C3;
+  color: #A0522D;
+}
+
+select option:checked,
+select:focus option:checked {
+  background-color: #A0522D;
+  color: #FFFFFF;
+}
+
+/* 🔹 Asegura que el contenido principal siempre tenga altura mínima */
+main {
+  min-height: 100vh;
+  display: block;
+}
+
+/* ==============================
+   🚫 OCULTAR SCROLL EN CARRUSELES
+   ============================== */
+
+/* Clase global que usarán todos los carruseles */
+.carousel-scroll {
+  -ms-overflow-style: none !important; /* IE y Edge */
+  scrollbar-width: none !important; /* Firefox */
+  overflow: -moz-scrollbars-none;
+}
+
+/* Chrome, Safari, Opera */
+.carousel-scroll::-webkit-scrollbar {
+  display: none !important;
+}
+
+/* Aplica a cualquier <section> con scroll horizontal */
+section::-webkit-scrollbar {
+  display: none !important;
+}
+section {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+/* 🔹 Para compatibilidad extra si usas Tailwind con clases dinámicas */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none !important;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+

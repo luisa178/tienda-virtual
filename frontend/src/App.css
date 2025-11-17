@@ -1,0 +1,43 @@
+/* 🔸 Personalización del menú desplegable (select) */
+select {
+  background-color: #FBF8F5;
+  border-color: #A0522D;
+  color: #4B3C2E;
+}
+
+/* 🔹 Opciones internas del select */
+select option {
+  background-color: #FBF8F5; /* Fondo base del menú */
+  color: #4B3C2E;            /* Texto marrón suave */
+}
+
+/* 🔹 Cuando pasas el mouse sobre una opción (solo en algunos navegadores) */
+select option:hover {
+  background-color: #E3D9C3; /* Beige más oscuro */
+  color: #A0522D;
+}
+
+/* 🔹 Opción seleccionada dentro del menú (enfasis visual sin azul feo) */
+select option:checked,
+select:focus option:checked {
+  background-color: #A0522D;
+  color: #FFFFFF;
+}
+
+/* 🔹 Asegura que el contenido principal tenga espacio para las gráficas */
+main {
+  min-height: 100vh;
+  display: block;
+}
+/* Ocultar scrollbar en todos los navegadores */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE y Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+
+
